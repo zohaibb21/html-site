@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CI/CD Pipeline | Jenkins + Docker</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: "Segoe UI", Arial, sans-serif;
+      min-height: 100vh;
+      background: linear-gradient(135deg, #0f172a, #1e3a8a);
+      color: #f1f5f9;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 20px;
+      padding: 48px 40px;
+      max-width: 760px;
+      width: 100%;
+      text-align: center;
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.35);
+    }
+
+    .badge {
+      display: inline-block;
+      background: #22c55e;
+      color: #052e16;
+      font-weight: 700;
+      font-size: 13px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 20px;
+    }
+
+    h1 { font-size: 38px; margin-bottom: 12px; }
+
+    p.subtitle {
+      color: #cbd5e1;
+      font-size: 17px;
+      line-height: 1.6;
+      margin-bottom: 36px;
+    }
+
+    .pipeline {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 36px;
+    }
+
+    .step {
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 12px;
+      padding: 14px 18px;
+      min-width: 110px;
+    }
+
+    .step .icon { font-size: 26px; }
+    .step .name { font-size: 14px; margin-top: 6px; font-weight: 600; }
+
+    .arrow { font-size: 22px; color: #60a5fa; }
+
+    .info {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 14px;
+      margin-bottom: 28px;
+    }
+
+    .info div {
+      background: rgba(15, 23, 42, 0.5);
+      border-radius: 12px;
+      padding: 16px;
+    }
+
+    .info span {
+      display: block;
+      font-size: 12px;
+      color: #94a3b8;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-bottom: 6px;
+    }
+
+    .info strong { font-size: 16px; }
+
+    footer { font-size: 13px; color: #94a3b8; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="badge">✔ Deployment Successful</div>
+
+    <h1>CI/CD Pipeline Project</h1>
+    <p class="subtitle">
+      This page was automatically built and deployed using
+      GitHub, Jenkins, SonarQube and Docker on AWS EC2.
+    </p>
+
+    <div class="pipeline">
+      <div class="step"><div class="icon">🐙</div><div class="name">GitHub</div></div>
+      <div class="arrow">➜</div>
+      <div class="step"><div class="icon">⚙️</div><div class="name">Jenkins</div></div>
+      <div class="arrow">➜</div>
+      <div class="step"><div class="icon">🔍</div><div class="name">SonarQube</div></div>
+      <div class="arrow">➜</div>
+      <div class="step"><div class="icon">🐳</div><div class="name">Docker</div></div>
+    </div>
+
+    <div class="info">
+      <div><span>Student</span><strong>Zohaib Babar</strong></div>
+      <div><span>University</span><strong>University of Lahore</strong></div>
+      <div><span>Hosted On</span><strong>AWS EC2</strong></div>
+    </div>
+
+    <footer>Version 1.0 · Push a change to GitHub to trigger a new build</footer>
+  </div>
+</body>
+</html>
